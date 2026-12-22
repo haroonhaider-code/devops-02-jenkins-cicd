@@ -9,6 +9,12 @@ builds a Docker image, pushes it to a registry, and deploys it.
 
 - `Jenkinsfile` — the full declarative pipeline.
 
+## Prerequisites
+
+- Jenkins with the Docker Pipeline plugin
+- Docker on the Jenkins agent
+- A container registry account and a Jenkins credential for it
+
 ## Pipeline stages
 
 1. **Checkout** — pull the source from Git.
@@ -26,12 +32,6 @@ Replace the placeholders in the `Jenkinsfile`:
 - `docker-registry-creds` — a Jenkins username/password credential ID.
 - Build/test commands for your stack (npm, mvn, pytest, ...).
 - The deploy step for your target (SSH host, Kubernetes cluster, ...).
-
-## Prerequisites
-
-- Jenkins with the Docker Pipeline plugin
-- Docker on the Jenkins agent
-- A container registry account and a Jenkins credential for it
 
 ## What I learned
 
